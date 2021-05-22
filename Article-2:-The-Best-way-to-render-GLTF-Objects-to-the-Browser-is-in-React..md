@@ -7,6 +7,7 @@ Because it's just to_cool_to_not_do_that 😎.
 Just check out any of these sites:
 - [Lion](https://www.tecatepalnorte.com/en)
 - [Museum of Annoying Experiences](https://annoyingmuseum.zendesk.com/)
+- [Battle Damaged Sci-fi Helmet - PBR](https://sketchfab.com/3d-models/battle-damaged-sci-fi-helmet-pbr-b81008d513954189a063ff901f7abfe4)
 
 ### Contents of this article:
 
