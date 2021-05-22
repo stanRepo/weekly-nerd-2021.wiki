@@ -1,6 +1,6 @@
-# Rendering GLTF Objects to the browser.
+# The Best way to render GLTF Objects to the Browser is in React.
 
-This article is meant to inspire web developers to implement 3d assets as a matter of progressive enhancement into their projects. 
+This article is meant to inspire web developers to implement 3d assets into their projects. 
 
 Because it's just to_cool_to_not_do_that 😎. 
 
@@ -12,12 +12,12 @@ Just check out any of these sites:
 
 1. What is a GLTF Object?
 2. Why should u use this in your web projects?
-3. How to render GLTF Objects in the browser.
+3. How to render GLTF Objects in the browser with react.
 4. What next?
 
 Difficulty level: ⭐ ⭐ ⭐ ★ ★
 
-## First and foremost, A WHAT?!
+## 1. What is a GLTF Object?
 
 GLTF stands for Graphics Language Transmission Format. Which is a fancy way of saying: A standard file format for three-dimensional scenes and models. They come in **two flavours depending on the file extension:**
 
@@ -35,7 +35,7 @@ The external files in a .gltf could be for instance textures which are being ref
 
  A .glb is way faster in loading times as mentioned by the creators at the Khronos institute (3). Therefore I also recommend .glb files for web rendering.
 
-## Second of all, WHY?!
+2. Why should u use this in your web projects?
 
 Because it's cool 😎. **And...**
 
