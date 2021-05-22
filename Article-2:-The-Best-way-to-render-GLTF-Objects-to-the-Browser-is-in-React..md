@@ -35,7 +35,7 @@ The external files in a .gltf could be for instance textures which are being ref
 
  A .glb is way faster in loading times as mentioned by the creators at the Khronos institute (3). Therefore I also recommend .glb files for web rendering.
 
-2. Why should u use this in your web projects?
+## 2. Why should u use this in your web projects?
 
 Because it's cool 😎. **And...**
 
@@ -46,7 +46,7 @@ Well, given the capabilities of software like Blender, the quality level of grap
 
 There's lots of ways you could implement these 3D objects but I leave that to your imagination. Feeling uninspired? Take a look at [award winning designs](https://www.awwwards.com/websites/three-js/)
 
-## HOW?
+## 3. How to render GLTF Objects in the browser with react.
 
 After you created a .glb file in your software of choice or downloaded (please always credit the author) one from the internet you are ready to render it to the web.
 
@@ -109,7 +109,7 @@ export default function App() {
 ```
 
 So the structure looks something like this:
-Canvas > Lights, 3D Objects, Environment files (HDRI), Shadows, OrbitControls (make user move around width controls)
+Canvas > Lights, 3D Objects, Environment files (HDRI), Shadows, OrbitControls (make the user move around with controls)
 This is the most declarative way of writing 3D assets to the web in my opinion. 
 
 
