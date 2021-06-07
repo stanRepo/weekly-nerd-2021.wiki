@@ -1,9 +1,15 @@
+# Opdracht
+
 Je hebt geleerd hoe je toegankelijke websites kan maken. Een belangrijk uitgangspunt voor een digital designer is er voor zorgen dat een website door iedereen te gebruiken is. Toch zijn veel ontwikkelbedrijven zelf niet 'inclusive'. Ook de tech-industrie bestaat voor een groot deel uit dezelfde type personen en testen vervolgens hun websites bij weer dezelfde types, met stereotypering, vooroordelen en biased uitkomsten tot gevolg. Herken je dit als probleem? Moet dit veranderen? In wat voor team zie jij jezelf graag werken? Lees het artikel On racism and sexism in branding, user interface, and tech en het project Working towards a more inclusive design scene in The Netherlands en gebruik dit voor het beantwoorden van de vraag.
 
+
+-----------------
+
+# Introductie
 Ik vind dit een moeilijk onderwerp. Voornamelijk omdat ik dit exclusiviteit zich nooit tegen mij gericht heeft. Bedrijven waar ik gewerkt hebt gaven nooit de nadruk aan inclusiviteit. Tenzij inclusiviteit betekende dat arbeidsimmigranten voor een lager loon konden werken. Of als ze hun arbeidsrecht niet verstonden. Dan stond inclusiviteit snel vooraan bij het management. 
 
 
-Even in het algemeen.
+## Even in het algemeen.
 Zelf geloof ik in gelijkheid van kansen, niet in gelijkheid van uitkomst. Wanneer men door en door wilt drukken dat alles netjes verdeeld wordt vind ik het moeilijk om daar reden in te zien. Beste man/vrouw voor de plek. Dat is voor mij het doel. Ik houd dit dan ook voor ogen omdat inclusiviteit oneindig deelbaar is. Al die hokjes zijn niks voor mij en als blanke jongeman uit bevooroordeeld Nederland vind ik het maar moeilijk om daar voor uit te komen deze dagen. Iedereen moet natuurlijk wel een eigen pagina in het grote boek der individueen hebben... Ik kijk toch liever naar gelijkheden.
 
 
@@ -15,7 +21,7 @@ Wat ik wel weet is dat deze vrouwen in de minder arbeidsintensieve beroepen van 
 
 Ik kan mij alleen maar voorstellen dat dit op veel meer vlakken binnen de tech industrie het geval is. Begrijp mij niet verkeerd. Wanneer er een inclusief aanbod is en er is een exclusief team, is dat zeker raar. Naar mijn ervaring heeft dit echter vaak een andere oorzaak dan het moedwillig exclusief willen zijn. 
 
-# moet dit veranderen?
+# Moet dit veranderen?
 
 Wat moet veranderen is de wil om de oorzaak te achterhalen. Het artikel op [https://inclusief.design](https://inclusief.design/) geeft al aan dat er vele voordelen te behalen zijn met inclusiviteit toepassen binnen een ontwikkelaarsteam. Maar ik ben het niet eens met de gedachtegang van meerdere van deze punten. Er wordt bijvoorbeeld meermaals genoemd dat het geld op zou leveren. (minder recruitment kosten, hogere returns etc) Heel fijn, maar dat impliceerd ook dat het een reden voor afschaffing is als het geld kost, en doordat inclusiviteit in mij ogen oneindig deelbaar is is er altijd een reden waarom het geld kost (of waarom het meer geld zou moeten kosten). Wanneer er over geld gesproken wordt (en vooral geld besparen) is er dus altijd een goede reden om niet inclusief te zijn als team. Het hangt vooral samen met wat het doel is en wat men wilt bereiken. 
 
@@ -23,7 +29,7 @@ Of de mate van inclusiviteit moet veranderen is vooral afhankelijk van de vraag 
 
 Maar dit blijkt toch een moeilijk bespreekbaar onderwerp. het komt uiteindelijk neer op de segragerende voorbeeld-vraagstelling: "Hoeveel Aziaten, Spanjaarden, Russen, Vrouwen, Mannen, Bejaarden en net afgestudeerden wil als werkgever in mijn team om optimaal te zijn". Mijn antwoord: "Het zou een stuk optimaler zijn als je jezelf die vraag niet stelt en letterlijk elke sollicitant af gaat tot je de eerste de beste hebt."
 
-# in wat voor team zie ik mijzelf graag werken?
+# In wat voor team zie ik mijzelf graag werken?
 
 Het liefste heb ik een team waarin iedereen dezelfde taal spreekt. Maar deze spreekwoordelijke taal houd zich niet vast aan een woordenboek. Het gaat erom dat je binnen een team op 1 lijn zit met elkaar. Dat je elkaar begrijpt, "verstaat" en dat je daardoor op elkaars sterke en zwakke punten in kunt spelen ten behoeve van het resultaat wat aan het einde van de maand weer opgeleverd moet worden. 
 
