@@ -35,3 +35,12 @@ Het liefste heb ik een team waarin iedereen dezelfde taal spreekt. Maar deze spr
 
 Ik zie mijzelf het liefst werken in een team waarin inclusiviteit geen centraal gestuurde ideologie is. Natuurlijk moet er getest worden op een breed publiek waarin zoveel mogelijk personen vertegenwoordigd zijn. Natuurlijk heeft uitsluiting geen plaats in mijn ideale team. Maar er zal ook geen selectie op basis van inclusiviteit plaats vinden. Sterker nog, een selectie op basis van individuele gelijkenissen zou juist goed kunnen werken. De leuke "klik" met je collegas mag toch op basis van gelijkheid zijn? 
 
+## Overig
+
+Wat betreft het stereotypering uit de opdracht vraagstelling wil ik nog iets toevoegen.
+De makkelijkste manier om te beseffen op wie je je website moet testen zodat het niet op gelijken getest wordt: Kijk naar jezelf en besef dat alles wat haaks staat op jou een tekenend aspect is van de persoon die je zou moeten testen. 
+Kijk bijvoorbeeld naar je handen, kun je ze zien? Test op iemand die blind is en op iemand die geen handen heeft. Liggen ze stil? Test op iemand die ze niet stil kan houden. probeer hierbij out of the box te denken. Dit is een goeie manier om te zorgen dat je alle mogelijke testpersonen meeneemt.
+
+Daarnaast wil ik het volgende zeggen. De mensen die nu leven zijn niet verantwoordelijk voor de acties van hun voorouders. Maar zij kunnen wel bijdragen aan een betere wereld. Heb hierbij geduld. Deze progressie zal met vallen en opstaan gaan en bedrijven moeten open en eerlijk over hun fouten zijn maar daarbij niet vergeten waar zij voor staan. We kunnen niet alle sanitair bedrijven op hun vingers blijven tikken dat er geen gender-neutral toiletten zijn. Focus je eerst maar weer op wereldwijd schoon stromend drinkwater. Zo is het ook met de tech industrie. De wereld veranderd continue en er zal gerust nog wel een logo gebruikt worden die niet iedereen aan staat. 
+
+Maar als dat het ergste is, dan valt het nu gelukkig alweer mee.
