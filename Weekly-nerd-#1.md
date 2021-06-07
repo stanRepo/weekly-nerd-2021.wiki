@@ -16,7 +16,7 @@ That said, the second most important thing would be patterns. Code patterns and 
 
 Starting with design patterns. A good frontender knows his/her ways around when struck with pattern related phrases. Things like navigation, pagination, breadcrumbs. The regular user friendly design patterns should be part of the obvious knowledge. Then we have accessability. Designing things in patterns that are by default accessible to users of all sorts is something a good frontender should be able to do. More than that it should also be part of the ordinary knowledge in my opinion. I would advice to know your tools around accessability because tooling makes this topic a lot easier to work with. There are a lot of browser extensions that can help with all sorts of accessability issues.  
 
-In terms of code patterns, a good frontender knows the code pattern that their client / employer wants them to use. This would make it that much easier to cooperate with colleagues. Personally I like object-oriented javascript but I wouldn't say it is a must have for being a good frontender. Whatever works for you, as long as you make it work good and your co-workers can work alongside with you.
+In terms of code patterns, a good frontender knows the code pattern that their client / employer wants them to use. This would make it that much easier to cooperate with colleagues. Personally I like object-oriented javascript with the google style guide but I wouldn't say it is a must have for being a good frontender. Whatever works for you, as long as you make it work good and your co-workers can work alongside with you.
 
 
 # What kind of frontender am I?
