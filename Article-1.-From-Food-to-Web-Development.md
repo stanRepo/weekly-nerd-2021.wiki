@@ -19,7 +19,7 @@ Developing any idea into a consumer ready product takes a lot of similar steps. 
 
 What are examples of these benifits? Take a look at the image below:
 
-![Product Layers](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmarketing-insider.eu%2Fthree-levels-of-product%2F&psig=AOvVaw1T03fp6mLo-E1qb5QWhHq2&ust=1623840872304000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMDH3eS8mfECFQAAAAAdAAAAABAD)
+![Product Layers](https://marketing-insider.eu/wp-content/uploads/2015/04/Three-Levels-of-Product.jpg)
 
 (1)
 
