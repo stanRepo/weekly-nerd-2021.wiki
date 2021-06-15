@@ -11,7 +11,7 @@ So what is web development? I see Web Development as everything between the idea
 
 Theres a lot of similarities in these explanations and they're not there just because of the way I formulated it, they've always been there. 
 
-Developing any idea into a consumer ready product takes a lot of similar steps. For instance, the following questions are applicable for Food and Web Products and give a good impression of the resulting product:
+Developing any idea into a consumer ready product takes a lot of similar steps. For instance, the following questions are applicable for Food and Web Products and give a good impression of the resulting product when answered correctly:
 
 1. What are the products core untouchable benifits
 2. What are the products physical benifits.
@@ -23,8 +23,13 @@ What are examples of these benifits? Take a look at the image below:
 
 (1)
 
+These keywords should speak to the imagination of both a food developer and a web developer. Even the way this diagram is implemented into the road to a definitive product is the same. These questions are of equal importance to both developers and its awnsers should be accessed evenly.
+ 
 
 # Why?
+
+But Stan, Why would one try to implement web development into their Food company? As I explain in my other article
+
 
 # How?
 
