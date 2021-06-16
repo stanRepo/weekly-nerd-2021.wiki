@@ -5,7 +5,7 @@ In de verschillende vakken die je hebt gevolgd zijn technieken en werkwijzen aan
 
 ## Web App From Scratch
 
-Nooit had ik voordat ik dit vak volgde gedacht dat ik deze informatie nog zo vaak nodig zou hebben. Web App From Scratch heeft bij mij een fundament aan kennis overgebracht die ik zowel in de rest van de minor als in mijn eigen projecten nog steeds gebruik. Denk hierbij vooral aan API requests. Maar ook het gebruik van bijvoorbeeld Passport.js om in te loggen met Google of Facebook. 
+Nooit had ik voordat ik dit vak volgde gedacht dat ik deze informatie nog zo vaak nodig zou hebben. Web App From Scratch heeft bij mij een fundament aan kennis overgebracht die ik zowel in de rest van de minor als in mijn eigen projecten nog steeds gebruik. Denk hierbij vooral aan API requests. Maar ook het gebruik van bijvoorbeeld Passport.js om in te loggen met Google of Facebook. Dit jaar heb ik mijn app voor dit vak volledig geschreven met classes. Dit bracht bij mij een nieuw begrip over van herbruikbare code. Hiervoor gebruikte ik code ook al regelmatig opnieuw door het op te slaan als "property" van een "constante". Echter zorgde deze manier ervoor dat verschillende delen van mijn code dezelfde geüpdate "store" konden gebruiken. Deze kennis neem ik zeker mee naar mijn volgende projecten.
 
 
 ## CSS To The Rescue
